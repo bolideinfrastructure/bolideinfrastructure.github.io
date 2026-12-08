@@ -647,13 +647,15 @@ footer { background: var(--dark); color: #aaa; padding: 50px 24px 30px; }
           <p class="proj-desc">Supply and installation of flameless office partitioning, drywall, toilet accessories, kitchen unit and finishing works across boardroom, kitchen, four offices and ablutions.</p>
           <div class="proj-gallery">
             <img src="images/IMG-20261121-WA0071.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261121-WA0071.jpg',this)" alt="NCO Advocates Fit-Out 1">
-            <img src="images/92118.jpg" onclick="event.stopPropagation();openLightbox('images/92118.jpg',this)" alt="NCO Advocates Fit-Out 2">
-            <img src="images/81841.jpg" onclick="event.stopPropagation();openLightbox('images/81841.jpg',this)" alt="NCO Advocates Fit-Out 3">
-            <img src="images/81842.jpg" onclick="event.stopPropagation();openLightbox('images/81842.jpg',this)" alt="NCO Advocates Fit-Out 4">
-            <img src="images/81825.jpg" onclick="event.stopPropagation();openLightbox('images/81825.jpg',this)" alt="NCO Advocates Fit-Out 5">
-            <img src="images/81828.jpg" onclick="event.stopPropagation();openLightbox('images/81828.jpg',this)" alt="NCO Advocates Fit-Out 6">
-            <img src="images/81777.jpg" onclick="event.stopPropagation();openLightbox('images/81777.jpg',this)" alt="NCO Advocates Fit-Out 7">
-            <img src="images/81874.jpg" onclick="event.stopPropagation();openLightbox('images/81874.jpg',this)" alt="NCO Advocates Fit-Out 8">
+            <img src="images/IMG-20261201-WA0212.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0212.jpg',this)" alt="NCO Advocates Fit-Out 2">
+            <img src="images/IMG-20261201-WA0219.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0219.jpg',this)" alt="NCO Advocates Fit-Out 3">
+            <img src="images/IMG-20261201-WA0225.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0225.jpg',this)" alt="NCO Advocates Fit-Out 4">
+            <img src="images/IMG-20261201-WA0226.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0226.jpg',this)" alt="NCO Advocates Fit-Out 5">
+            <img src="images/IMG-20261201-WA0228.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0228.jpg',this)" alt="NCO Advocates Fit-Out 6">
+            <img src="images/IMG-20261201-WA0231.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0231.jpg',this)" alt="NCO Advocates Fit-Out 7">
+            <img src="images/IMG-20261201-WA0236.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0236.jpg',this)" alt="NCO Advocates Fit-Out 8">
+            <img src="images/IMG-20261201-WA0252.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261201-WA0252.jpg',this)" alt="NCO Advocates Fit-Out 9">
+            <img src="images/IMG-20261205-WA0029.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261205-WA0029.jpg',this)" alt="NCO Advocates Fit-Out 10">
           </div>
           <div class="proj-footer">
             <span class="proj-value">ZMW 251,997</span>
@@ -1326,11 +1328,4 @@ function _lbShow(){
   ctr.textContent=_lbImgs.length>1?(_lbIdx+1)+' / '+_lbImgs.length:'';
 }
 function lightboxStep(dir){
-  _lbIdx=(_lbIdx+dir+_lbImgs.length)%_lbImgs.length;
-  _lbShow();
-}
-function closeLightbox(){document.getElementById('lightbox').style.display='none';document.body.style.overflow='';_lbImgs=[];_lbIdx=0;}
-var _lbTouchX=0;
-document.getElementById('lightbox').addEventListener('touchstart',function(e){_lbTouchX=e.touches[0].clientX;},{passive:true});
-document.getElementById('lightbox').addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-_lbTouchX;if(Math.abs(dx)>50){lightboxStep(dx<0?1:-1);}},{passive:true});
-document.addEventListener('keydown',function(e){
+  _lbIdx=(_lbIdx+dir+_lbImgs.length)%_lbImgs
