@@ -647,6 +647,13 @@ footer { background: var(--dark); color: #aaa; padding: 50px 24px 30px; }
           <p class="proj-desc">Supply and installation of flameless office partitioning, drywall, toilet accessories, kitchen unit and finishing works across boardroom, kitchen, four offices and ablutions.</p>
           <div class="proj-gallery">
             <img src="images/IMG-20261121-WA0071.jpg" onclick="event.stopPropagation();openLightbox('images/IMG-20261121-WA0071.jpg',this)" alt="NCO Advocates Fit-Out 1">
+            <img src="images/92118.jpg" onclick="event.stopPropagation();openLightbox('images/92118.jpg',this)" alt="NCO Advocates Fit-Out 2">
+            <img src="images/81841.jpg" onclick="event.stopPropagation();openLightbox('images/81841.jpg',this)" alt="NCO Advocates Fit-Out 3">
+            <img src="images/81842.jpg" onclick="event.stopPropagation();openLightbox('images/81842.jpg',this)" alt="NCO Advocates Fit-Out 4">
+            <img src="images/81825.jpg" onclick="event.stopPropagation();openLightbox('images/81825.jpg',this)" alt="NCO Advocates Fit-Out 5">
+            <img src="images/81828.jpg" onclick="event.stopPropagation();openLightbox('images/81828.jpg',this)" alt="NCO Advocates Fit-Out 6">
+            <img src="images/81777.jpg" onclick="event.stopPropagation();openLightbox('images/81777.jpg',this)" alt="NCO Advocates Fit-Out 7">
+            <img src="images/81874.jpg" onclick="event.stopPropagation();openLightbox('images/81874.jpg',this)" alt="NCO Advocates Fit-Out 8">
           </div>
           <div class="proj-footer">
             <span class="proj-value">ZMW 251,997</span>
@@ -1327,20 +1334,3 @@ var _lbTouchX=0;
 document.getElementById('lightbox').addEventListener('touchstart',function(e){_lbTouchX=e.touches[0].clientX;},{passive:true});
 document.getElementById('lightbox').addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-_lbTouchX;if(Math.abs(dx)>50){lightboxStep(dx<0?1:-1);}},{passive:true});
 document.addEventListener('keydown',function(e){
-  var lb=document.getElementById('lightbox');
-  if(lb.style.display!=='flex')return;
-  if(e.key==='Escape')closeLightbox();
-  if(e.key==='ArrowRight')lightboxStep(1);
-  if(e.key==='ArrowLeft')lightboxStep(-1);
-});
-function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
-function filterProjects(sector,btn){
-  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.proj-card').forEach(card=>{
-    card.style.display=(sector==='all'||card.dataset.sector===sector)?'block':'none';
-  });
-}
-</script>
-</body>
-  </html>
